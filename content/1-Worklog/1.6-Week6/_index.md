@@ -1,5 +1,5 @@
 ---
-title: "Week 6 Work Report"
+title: "Week 6 Worklog"
 date: 2026-10-19
 weight: 6
 chapter: false

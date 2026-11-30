@@ -5,9 +5,9 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-**Week 1:** [AWS foundations, IAM, VPC, EC2, and application credentials](1.1-week1/)
+**Week 1:** [Labs on AWS account setup, VPC networking, and S3 access from EC2](1.1-week1/)
 
-**Week 2:** [Storage, database resilience, scaling, monitoring, and hybrid DNS](1.2-week2/)
+**Week 2:** [Labs on static website hosting, RDS recovery, and EC2 Auto Scaling](1.2-week2/)
 
 **Week 3:** [AWS CLI, resource tags, Secrets Manager, and Figma](1.3-week3/)
 

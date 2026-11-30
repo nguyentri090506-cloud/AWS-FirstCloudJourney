@@ -1,5 +1,5 @@
 ---
-title: "Week 9 Work Report"
+title: "Week 9 Worklog"
 weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "

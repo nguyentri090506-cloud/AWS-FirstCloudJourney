@@ -5,9 +5,9 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-**Tuần 1:** [Nền tảng AWS, IAM, VPC, EC2 và credential ứng dụng](1.1-week1/)
+**Tuần 1:** [Lab thiết lập tài khoản AWS, cấu hình VPC và truy cập S3 từ EC2](1.1-week1/)
 
-**Tuần 2:** [Lưu trữ, dự phòng dữ liệu, co giãn, giám sát và Hybrid DNS](1.2-week2/)
+**Tuần 2:** [Lab chạy website tĩnh, khôi phục RDS và kiểm tra EC2 Auto Scaling](1.2-week2/)
 
 **Tuần 3:** [AWS CLI, quản lý tag, Secrets Manager và Figma](1.3-week3/)
 
