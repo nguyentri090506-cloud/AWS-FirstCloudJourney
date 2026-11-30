@@ -5,31 +5,23 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Trong thời gian thực tập tại **Công ty TNHH AWS Việt Nam** từ **14/09/2026** đến **14/12/2026**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức được trang bị tại trường vào môi trường làm việc thực tế.
+Kỳ thực tập của em tại **Công ty TNHH AWS Việt Nam** diễn ra từ **14/09/2026** đến **14/12/2026**. Em bắt đầu bằng các bài lab AWS, sau đó vận dụng kiến thức đã học khi tham gia **Bite to Business**, dự án thương mại điện tử thực phẩm B2B của nhóm.
 
-Tôi tham gia dự án **Bite to Business**, một website bán thực phẩm B2B có Generative UI sử dụng Amazon Bedrock và được triển khai trên AWS, qua đó cải thiện các kỹ năng về kiến trúc cloud trên AWS, phát triển backend và frontend, CI/CD, viết tài liệu kỹ thuật và làm việc nhóm.
+Phần em trực tiếp làm là thiết kế trên Figma và lập trình giao diện xem sản phẩm, thanh toán và theo dõi đơn hàng. Qua Workshop, em cũng tìm hiểu cách triển khai frontend và backend trên AWS, trong đó S3 và CloudFront phân phối website còn ECS Fargate chạy backend.
 
-Về tác phong, tôi luôn cố gắng hoàn thành tốt nhiệm vụ, tuân thủ nội quy và tích cực trao đổi với đồng nghiệp để nâng cao hiệu quả công việc.
+| STT | Tiêu chí | Nhận xét cụ thể | Tốt | Khá | Trung bình |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Kiến thức chuyên môn | Em hiểu vai trò của các dịch vụ AWS đã học trong lab và biết vận dụng kiến thức đó vào dự án. | ☐ | ✅ | ☐ |
+| 2 | Khả năng tự học và nghiên cứu | Em có thể tự đọc tài liệu và làm theo bài lab. Với một số nội dung mới, em vẫn cần thêm thời gian để nắm vững. | ☐ | ✅ | ☐ |
+| 3 | Tính chủ động trong công việc | Em thực hiện các phần việc được giao. Đôi lúc em vẫn cần được hướng dẫn để xác định cách làm tiếp. | ☐ | ✅ | ☐ |
+| 4 | Kỷ luật và tuân thủ quy định | Em tuân thủ giờ giấc, nội quy nơi thực tập và quy trình làm việc đã thống nhất. | ✅ | ☐ | ☐ |
+| 5 | Kỹ năng giao tiếp | Em báo cáo rõ và đủ phần việc đã làm cùng kết quả đạt được. | ✅ | ☐ | ☐ |
+| 6 | Làm việc nhóm | Em phối hợp hiệu quả với các thành viên và trao đổi với nhóm khi phần frontend của em liên quan đến công việc chung. | ✅ | ☐ | ☐ |
+| 7 | Năng lực giải quyết vấn đề | Em xử lý được các vấn đề được bàn giao. Em muốn rèn thêm cách xác định nguyên nhân khi gặp lỗi chưa quen. | ☐ | ✅ | ☐ |
+| 8 | Đóng góp cho Workshop | Em hoàn thành hiệu quả phần việc được giao cho Workshop và được các thành viên trong nhóm ghi nhận. | ✅ | ☐ | ☐ |
+| 9 | Đánh giá tổng thể kỳ thực tập | Em tiến bộ về lập trình frontend và hiểu rõ hơn cách các dịch vụ AWS phối hợp trong dự án. Em cần tự tin hơn khi tự học và xử lý việc mới. | ☐ | ✅ | ☐ |
 
-Để phản ánh một cách khách quan quá trình thực tập, tôi xin tự đánh giá bản thân dựa trên các tiêu chí dưới đây:
+### Điểm em muốn cải thiện
 
-| STT | Tiêu chí                            | Mô tả                                                                                            | Tốt | Khá | Trung bình |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | --- | --- | ---------- |
-| 1   | **Kiến thức và kỹ năng chuyên môn** | Hiểu biết về ngành, áp dụng kiến thức vào thực tế, kỹ năng sử dụng công cụ, chất lượng công việc | ☐   | ✅  | ☐          |
-| 2   | **Khả năng học hỏi**                | Tiếp thu kiến thức mới, học hỏi nhanh                                                            | ☐   | ✅  | ☐          |
-| 3   | **Chủ động**                        | Tự tìm hiểu, nhận nhiệm vụ mà không chờ chỉ dẫn                                                  | ☐   | ☐   | ✅         |
-| 4   | **Tinh thần trách nhiệm**           | Hoàn thành công việc đúng hạn, đảm bảo chất lượng                                                | ☐   | ✅  | ☐          |
-| 5   | **Kỷ luật**                         | Tuân thủ giờ giấc, nội quy, quy trình làm việc                                                   | ✅  | ☐   | ☐          |
-| 6   | **Tính cầu tiến**                   | Sẵn sàng nhận feedback và cải thiện bản thân                                                     | ✅  | ☐   | ☐          |
-| 7   | **Giao tiếp**                       | Trình bày ý tưởng, báo cáo công việc rõ ràng                                                     | ✅   | ☐  | ☐          |
-| 8   | **Hợp tác nhóm**                    | Làm việc hiệu quả với đồng nghiệp, tham gia nhóm                                                 | ✅   | ☐  | ☐          |
-| 9   | **Ứng xử chuyên nghiệp**            | Tôn trọng đồng nghiệp, đối tác, môi trường làm việc                                              | ✅  | ☐   | ☐          |
-| 10  | **Tư duy giải quyết vấn đề**        | Nhận diện vấn đề, đề xuất giải pháp, sáng tạo                                                    | ☐   | ☐   | ✅         |
-| 11  | **Đóng góp vào dự án/tổ chức**      | Hiệu quả công việc, sáng kiến cải tiến, ghi nhận từ team                                         | ☐   | ✅  | ☐          |
-| 12  | **Tổng thể**                        | Đánh giá chung về toàn bộ quá trình thực tập                                                     | ☐   | ✅  | ☐          |
-
-### Cần cải thiện
-
-- Chia công việc lớn thành các mốc nhỏ và báo sớm rủi ro để nhóm kịp điều chỉnh kế hoạch.
-- Rèn cách xử lý lỗi có hệ thống bằng cách tái hiện lỗi, đọc log và kiểm tra từng giả thuyết.
-- Củng cố kỹ năng triển khai trên AWS, CI/CD và giám sát bằng cách theo dõi hoạt động của ứng dụng sau mỗi lần phát hành.
+- Duy trì cách tự học đều hơn. Sau khi đọc một chủ đề mới, em sẽ làm lại một bài lab nhỏ và ghi cách kiểm tra kết quả.
+- Khi gặp vấn đề chưa quen, em sẽ thử tái hiện lỗi và xem dấu hiệu có sẵn trước khi hỏi hướng dẫn.
