@@ -5,48 +5,21 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-### Đánh giá chung
+### Cảm nhận về chương trình thực tập FCAJ
 
-**1. Môi trường làm việc**  
-Môi trường làm việc thân thiện và cởi mở. Các thành viên First Cloud Journey (FCJ) luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc, nên mình chưa bao giờ phải loay hoay một mình với vấn đề khó. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Mình mong chương trình có thêm các buổi giao lưu hoặc team bonding để thực tập sinh ở các nhóm khác nhau hiểu nhau hơn.
+Em bắt đầu với các bài lab AWS rồi cùng nhóm làm dự án **Bite to Business**. Phần em trực tiếp làm là thiết kế trên Figma và lập trình các trang xem sản phẩm, thanh toán và theo dõi đơn hàng. Khi tìm hiểu phần triển khai trong Workshop, em hiểu rõ hơn những gì diễn ra sau khi viết xong giao diện, từ cách website được phân phối đến đường đi của một yêu cầu API tới backend.
 
-**2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn chi tiết, kiên nhẫn giải thích khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Điều mình quý nhất là mentor để mình tự thử và tự giải quyết vấn đề trước, sau đó mới gợi ý hướng đi thay vì đưa sẵn đáp án. Team admin hỗ trợ thủ tục, cung cấp tài liệu cần thiết và giúp mọi thứ diễn ra suôn sẻ để mình tập trung vào việc học.
+Các buổi chia sẻ cộng đồng cho em cơ hội nghe những nhóm khác kể về vấn đề họ gặp trong công việc. Em thấy các ví dụ về bàn giao giữa các nhóm và kiểm tra hệ thống khi gặp lỗi khá sát với việc làm dự án nhóm.
 
-**3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc phù hợp với những gì mình học ở trường như lập trình, cơ sở dữ liệu và kiến trúc phần mềm. Đồng thời, mình được tiếp cận những mảng mới chưa từng làm như hạ tầng cloud, CI/CD và generative AI trên AWS. Việc xây dựng dự án Bite to Business giúp mình nối kiến thức lý thuyết với một hệ thống chạy thật.
+### Mức độ hài lòng
 
-**4. Cơ hội học hỏi & phát triển kỹ năng**  
-Mình được thực hành với nhiều dịch vụ AWS, từ mạng, container đến serverless và Amazon Bedrock. Ngoài kỹ năng kỹ thuật, mình còn cải thiện khả năng làm việc nhóm, lập kế hoạch và viết tài liệu thông qua báo cáo hằng tuần, các bài blog và workshop. Mentor cũng chia sẻ nhiều câu chuyện thực tế và lời khuyên nghề nghiệp, giúp mình định hướng rõ hơn con đường muốn phát triển.
+Em hài lòng với kỳ thực tập. Điều em thích nhất là được thấy website của nhóm chạy trên AWS sau khi cả nhóm đi qua các bước thiết kế và lập trình. Em cũng quý cách mentor cho em tự thử trước, rồi gợi ý chỗ cần kiểm tra khi em gặp vướng mắc. Nhờ vậy, em hiểu rõ hơn vì sao mình làm từng bước.
 
-**5. Văn hóa & tinh thần đồng đội**  
-Văn hóa rất tích cực: mọi người tôn trọng nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi deadline gấp, mọi người cùng chung tay hỗ trợ nhau, không phân biệt vị trí. Việc tham gia các sự kiện AWS và hoạt động cộng đồng cũng giúp mình cảm thấy là một phần của cộng đồng cloud lớn hơn, chứ không chỉ là một thực tập sinh làm theo danh sách việc.
+### Những điểm cần cải thiện
 
-**6. Chính sách / phúc lợi cho thực tập sinh**  
-Chương trình cho phép thời gian linh hoạt khi cần, giúp mình cân bằng giữa thực tập và việc học ở trường. Được tiếp cận tài liệu học tập, các buổi đào tạo nội bộ và sự kiện AWS là điểm cộng lớn mà không phải nơi nào cũng có.
+- Nên có một buổi rà kiến trúc ngắn khi các nhóm bắt đầu dự án. Mỗi nhóm có thể trình bày cách làm và xác định phần nào cần ưu tiên trước.
+- Nên có thêm một buổi thực hành xử lý lỗi vào giữa giai đoạn làm dự án. Các nhóm có thể mang một lỗi đã gặp tới để cùng xem cách đọc log hoặc kiểm tra thay đổi sau khi sửa.
 
----
+### Em có giới thiệu chương trình cho bạn bè không?
 
-### Một số câu hỏi khác
-
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?
-  - Được thấy dự án của nhóm đi từ ý tưởng đến một website chạy thật trên AWS, cùng sự nhiệt huyết của các mentor đã đồng hành. Giờ giấc linh hoạt cũng giúp mình học theo nhịp độ của bản thân.
-
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?
-  - Tổ chức thêm các buổi học thực hành và sự kiện, đặc biệt vào giữa chương trình khi các nhóm bắt đầu làm dự án.
-
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?
-  - Có. AWS được sử dụng trên toàn thế giới, nên được học qua một dự án thực tế cùng các mentor giàu kinh nghiệm là nền tảng rất tốt cho con đường cloud hay phát triển phần mềm. Kỹ năng và các mối quan hệ từ chương trình mở ra nhiều cơ hội việc làm.
-
----
-
-### Đề xuất & mong muốn
-
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?
-  - Nên có các buổi checkpoint ngắn để mentor xem kiến trúc của từng nhóm từ sớm, trước khi các nhóm đi quá xa theo một hướng.
-
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-  - Có, mình rất muốn tiếp tục, có thể tham gia các chương trình nâng cao hoặc hỗ trợ các bạn thực tập sinh khóa sau.
-
-- Góp ý khác (tự do chia sẻ):
-  - Cảm ơn các mentor và đội ngũ FCJ vì một kỳ thực tập ý nghĩa. Mình không chỉ học được về AWS mà còn học được cách làm việc, học hỏi và trưởng thành trong môi trường chuyên nghiệp.
+Có. Em sẽ giới thiệu FCAJ cho các bạn muốn học AWS qua dự án hoặc muốn hiểu phần frontend liên quan thế nào đến việc đưa ứng dụng lên chạy. Các bài lab giúp các bạn có chỗ bắt đầu. Khi làm dự án nhóm, mỗi bạn có cơ hội phụ trách một phần và xem phần mình làm kết nối với công việc của những người khác ra sao.

@@ -5,48 +5,21 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-### Overall Evaluation
+### My experience with the FCAJ internship
 
-**1. Working Environment**  
-The working environment is friendly and open. Members of the First Cloud Journey (FCJ) team are always ready to help when I get stuck, even outside working hours, so I never felt alone with a difficult problem. The workspace is tidy and comfortable, which helps me stay focused. One thing I would love to see is more social gatherings or team bonding activities, so interns from different groups can get to know each other better.
+I started with AWS labs and then worked with my team on **Bite to Business**. My part was designing screens in Figma and building frontend pages for product browsing, payment, and order tracking. Studying the deployment through the Workshop helped me understand what happens after I finish a page, including how the website is served and how an API request reaches the backend.
 
-**2. Support from Mentor / Team Admin**  
-The mentors give detailed guidance, explain patiently when I do not understand, and always encourage me to ask questions. What I value most is that they let me try and solve problems on my own first, then step in with hints instead of handing over the answer. The admin team handles paperwork, provides the documents I need, and keeps everything running smoothly so I can focus on learning.
+The community events gave me a chance to hear how other teams approach problems they face in practice. I found the examples about handing work between teams and checking a system when something goes wrong particularly relevant to group projects.
 
-**3. Relevance of Work to Academic Major**  
-The work fits well with what I studied at university, such as programming, databases, and software architecture. At the same time, it introduced me to areas I had never touched before, including cloud infrastructure, CI/CD, and generative AI on AWS. Building the Bite to Business project helped me connect theory with a real system that runs in production.
+### Satisfaction with the program
 
-**4. Learning & Skill Development Opportunities**  
-I gained hands-on experience with many AWS services, from networking and containers to serverless and Amazon Bedrock. Beyond technical skills, I improved my teamwork, planning, and technical writing through weekly reports, blog posts, and the workshop. The mentors also shared real-world stories and career advice that helped me see more clearly which direction I want to grow in.
+I was satisfied with the internship. The most rewarding part was seeing the team's website run on AWS after we had worked through the design and implementation. I also appreciated the way my mentors gave me time to try things myself, then suggested what to check when I got stuck. That helped me understand the steps I was taking.
 
-**5. Company Culture & Team Spirit**  
-The culture is positive: people respect each other, work seriously, and still keep things fun. When deadlines get tight, everyone pitches in and supports one another regardless of role. Attending AWS events and community sessions also made me feel part of a larger cloud community, not just an intern working on a task list.
+### Areas for improvement
 
-**6. Internship Policies / Benefits**  
-The program offers flexible working hours when needed, which made it easier to balance the internship with my studies. Access to learning resources, internal training sessions, and AWS events is a big plus that I would not easily get elsewhere.
+- Hold a short architecture review when teams start their projects. This would give each team a chance to explain its design and confirm which parts to tackle first.
+- Add a hands-on troubleshooting session midway through the project. Teams could bring an issue they encountered and compare how they checked the logs or verified a change.
 
----
+### Would I recommend the program to a friend?
 
-### Additional Questions
-
-- What did you find **most satisfying** during your internship?
-  - Seeing our team's project go from an idea to a website running on AWS, and the enthusiasm of the mentors who supported us along the way. The flexible schedule also helped me learn at my own pace.
-
-- What do you think the company **should improve** for future interns?
-  - Organize more hands-on study sessions and events, especially in the middle of the program when teams start building their projects.
-
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?
-  - Yes. AWS is used all over the world, so learning it in a real project with experienced mentors is a great foundation for a cloud or software career. The skills and connections from this program open many job opportunities.
-
----
-
-### Suggestions & Expectations
-
-- Do you have any suggestions to improve the internship experience?
-  - It would help to have short checkpoint sessions where mentors review each team's architecture early, before teams spend too much time in one direction.
-
-- Would you like to continue this program in the future?
-  - Yes, I would love to continue, either as a participant in advanced programs or by helping future interns.
-
-- Any other comments (free sharing):
-  - Thank you to the mentors and the FCJ team for a meaningful internship. I learned not only about AWS but also about how to work, learn, and grow in a professional environment.
+Yes. I would recommend FCAJ to friends who want to learn AWS through a project or see how frontend work fits into deploying an application. The labs give them a place to start, and the group project gives them a chance to own a part of the work and see how it fits with what others build.
