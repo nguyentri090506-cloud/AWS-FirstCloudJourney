@@ -1,0 +1,40 @@
+baseURL = "/"
+canonifyURLs = true
+title = "AWS First Cloud Journey"
+theme = "hugo-theme-learn"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+
+[params]
+  description = "FCJ internship report"
+  themeVariant = "workshop"
+  showVisitedLinks = true
+  ordersectionsby = "weight"
+
+[languages.en]
+  locale = "en-US"
+  label = "English"
+  weight = 1
+
+[[languages.en.menu.shortcuts]]
+  name = "<i class='fab fa-facebook'></i> AWS Study Group"
+  identifier = "AWS Study Group FB"
+  url = "https://www.facebook.com/groups/awsstudygroupfcj"
+  weight = 20
+
+[languages.vi]
+  locale = "vi-VN"
+  label = "Tiếng Việt"
+  weight = 2
+
+[[languages.vi.menu.shortcuts]]
+  name = "<i class='fab fa-facebook'></i> AWS Study Group"
+  identifier = "AWS Study Group FB"
+  url = "https://www.facebook.com/groups/awsstudygroupfcj"
+  weight = 20
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup.goldmark.renderer]
+  unsafe = true
