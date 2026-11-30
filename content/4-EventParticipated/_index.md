@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-This section records events I attended during my internship, the topics discussed, and lessons I can apply to learning and building systems on AWS.
+At one event I watched an AI agent hand work back to developers across time zones. At another I helped program a plush toy to respond to sound. These are my notes from five internship events, covering the demos I watched, the activity I took part in, and what I took away from each.
 
 ---
 

@@ -8,6 +8,8 @@ pre: " <b> 4.4. </b> "
 
 # Bài thu hoạch: Smart Plushies for Children
 
+Em tham gia một buổi thực hành STEM làm gấu bông phản hồi bằng âm thanh để tặng các bạn nhỏ mồ côi.
+
 ### Thông tin sự kiện
 
 | Mục          | Thông tin                                         |
@@ -17,25 +19,34 @@ pre: " <b> 4.4. </b> "
 | Địa điểm     | Tầng 36, Bitexco Financial Tower, TP. Hồ Chí Minh |
 | Vai trò      | Người tham gia                                    |
 
-### Mục tiêu
+### Mục tiêu sự kiện
 
-Tham gia hoạt động STEM thiện nguyện làm gấu bông thông minh, kết hợp lập trình và huấn luyện âm thanh, để làm quà hỗ trợ các bạn nhỏ mồ côi.
+- Thực hành kết nối đầu vào âm thanh, phần lập trình và phản hồi của một món đồ thật.
+- Tham gia làm quà và xem xét cách một bạn nhỏ sẽ tương tác với gấu bông.
 
-### Nội dung chính
+### Các bước làm và thử gấu bông
 
-- **Lập trình:** Thực hành lập trình phần tương tác cho gấu bông.
-- **Huấn luyện âm thanh:** Kết hợp phần âm thanh đã huấn luyện với chương trình để gấu bông phản hồi theo âm thanh.
-- **Quà tặng cho trẻ em mồ côi:** Hoàn thiện gấu bông thông minh để tặng các bạn nhỏ mồ côi, góp phần chia sẻ và hỗ trợ các em.
+#### 1. Lập trình phần phản hồi
 
-### Bài học rút ra
+Em tham gia thiết lập phần tương tác của gấu bông. Chương trình cần biết khi nào phải phản hồi và thực hiện một hành động để người cầm gấu có thể nhận ra. Đây là một thao tác nhỏ, có thể nhìn thấy kết quả ngay khi chạy thử.
 
-- Hiểu cách kết hợp lập trình và âm thanh trong một sản phẩm thực tế, không chỉ dừng lại trên máy tính.
-- Sản phẩm dành cho trẻ em cần dễ sử dụng, an toàn và phù hợp với lứa tuổi.
-- Kiến thức công nghệ cũng có thể dùng cho hoạt động cộng đồng, tạo giá trị cho những người cần được hỗ trợ.
+#### 2. Huấn luyện âm thanh và thử tương tác
+
+Cả nhóm làm phần nhận âm thanh, nối với chương trình rồi thử trên gấu bông. Đến lúc đó em nhìn thấy phần mềm hoạt động cùng món đồ thật. Việc xử lý âm thanh dễ hình dung hơn khi em có thể phát âm thanh thử và quan sát gấu bông phản hồi.
+
+#### 3. Hoàn thiện quà tặng
+
+Các món đã làm xong được chuẩn bị để tặng các bạn nhỏ mồ côi. Với một món đồ trẻ em sẽ cầm và chơi, cách tương tác cần đơn giản, an toàn và phù hợp với lứa tuổi. Lúc chạy thử, em chú ý xem phản hồi của gấu có đủ rõ để người dùng biết nó đã nhận được âm thanh hay chưa.
+
+### Điều em học được khi làm thử
+
+Em theo dõi được từ đầu vào đến phản hồi trong cùng một lượt thử. Phần lập trình và phần âm thanh vì vậy dễ hiểu hơn khi nhìn chúng hoạt động cùng nhau. Em cũng có thêm một cách kiểm tra sản phẩm nhỏ là tự làm thao tác người nhận sẽ làm và xem họ sẽ nhận được phản hồi gì.
 
 ### Cảm nhận
 
-Em cảm thấy vui và ý nghĩa khi tham gia hoạt động này, vì ngoài việc được học STEM qua thực hành, em còn được góp một món quà nhỏ cho các bạn nhỏ mồ côi. Lúc thấy con gấu bông phản hồi lại âm thanh sau khi tự tay lập trình và huấn luyện, em thấy rất thú vị và hiểu rõ hơn cách phần mềm kết hợp với phần cứng. Điều em thích nhất là kiến thức được học lại biến thành thứ có ích cho các em. Em cảm ơn ban tổ chức đã tạo ra một hoạt động thật ý nghĩa như vậy.
+Lúc nhớ lại buổi này, em nghĩ ngay tới đoạn cả nhóm phát âm thanh thử và gấu bông phản hồi. Em hình dung một bạn nhỏ cầm món quà lên và thử lần đầu. Em muốn bạn ấy nghe được phản hồi rõ ràng và tự hiểu chuyện gì vừa xảy ra qua một thao tác đơn giản.
+
+Cũng vì vậy mà buổi này khác một bài thực hành trên máy đối với em. Sau phần lập trình, cả nhóm có một món quà thật với cách tương tác mà người nhận có thể thử ngay.
 
 ---
 

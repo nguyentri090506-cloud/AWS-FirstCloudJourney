@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-Phần này ghi lại các sự kiện em tham dự trong kỳ thực tập, nội dung trao đổi và những bài học có thể áp dụng vào việc học, xây dựng hệ thống trên AWS.
+Ở một buổi, em xem AI agent bàn giao ticket cho nhóm lập trình khác múi giờ. Ở buổi khác, em trực tiếp tham gia lập trình gấu bông phản hồi bằng âm thanh. Đây là ghi chép của em về năm sự kiện trong kỳ thực tập, tập trung vào những gì em xem, làm và rút ra ở từng buổi.
 
 ---
 

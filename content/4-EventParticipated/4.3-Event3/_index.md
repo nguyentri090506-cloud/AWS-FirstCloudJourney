@@ -8,6 +8,8 @@ pre: " <b> 4.3. </b> "
 
 # Event Report: MEET UP
 
+The October meetup started with a Vietnamese voice interview demo and moved into AWS account sharing, security review, and how agents manage context.
+
 ### Event Information
 
 | Item     | Details                                             |
@@ -17,62 +19,56 @@ pre: " <b> 4.3. </b> "
 | Location | Floor 26, Bitexco Financial Tower, Ho Chi Minh City |
 | Role     | Attendee                                            |
 
-### Purpose
+### Event Objectives
 
-Learn about AI agents, resource sharing, and security checks on AWS.
+- Follow a Vietnamese voice AI conversation from incoming audio to the spoken reply and interview record.
+- Learn how AWS accounts can share network resources and how security review fits into the development process.
+- See how AgentCore and Kiro Crew handle sessions, memory, context, and permissions.
 
-### Featured Speakers
+### Speakers
 
-- **Kiệt Trần** – AI Engineer, Revve AI.
-- **Long Huỳnh** – DevSecOps, Styl Solution.
+- **Kiệt Trần** – AI Engineer at Revve AI.
+- **Long Huỳnh** – DevSecOps at Styl Solution.
 - **Thịnh Nguyễn** – Styl Solution.
-- **Xuân An** – Leader, AWS Student Builder Group HCMUTE.
-- **Khoa Kiều** – Tech Lead, ACB.
+- **Xuân An** – Leader of the AWS Student Builder Group at HCMUTE.
+- **Khoa Kiều** – Tech Lead at ACB.
 - **Nghi Danh** – AWS Community Builder.
 
-### Sessions
+### Notes from the meetup sessions
 
-#### Session 1: Hear, Think, Speak – Vietnamese Voice AI
+#### 1. A phone interview with Vietnamese voice AI
 
-- The demo AI called a Cloud Engineer candidate for a three-minute Vietnamese interview, then produced a transcript, summary, and score.
-- Flow: greeting → experience → two technical questions → candidate questions → goodbye.
-- The STT → LLM → TTS pipeline needs good Vietnamese handling, interruption support, low latency, and content checks before speech output.
+In the demo, the agent called a candidate for a short Cloud Engineer interview. It asked about experience, moved through technical questions, left time for the candidate's questions, and produced a transcript, a summary, and a score. That output let me see what came out of the conversation after it ended.
 
-#### Session 2: AWS Resource Access Manager
+The pipeline had three stages. It converted speech into text, used a language model to decide what to say, and rendered its reply as speech. Pauses and interruptions make each stage visible to the caller. An incorrect transcription can also affect the next question and the final summary.
 
-- Share subnets, Transit Gateways, and Resolver rules across accounts to reuse infrastructure.
-- The owner manages the resources; RAM permissions, IAM, and SCPs control access.
-- Useful for enterprises with multiple teams/accounts and centralized network management.
+#### 2. Reusing network resources across AWS accounts
 
-#### Session 3: AWS Continuum / Security Agent
+The AWS Resource Access Manager session used subnets, Transit Gateways, and Resolver rules to illustrate resource sharing. An owner account can manage the shared resource while teams in other accounts use it for their work. I noted the need to identify the resource owner and check the permissions that apply to the account using it.
 
-- Review designs, Terraform/code, and GitHub/GitLab PRs/MRs; comment on affected lines and suggest patches.
-- Pentest SIT/UAT with test credentials, check exploit chains, and return attack graphs and evidence. Retest after fixing issues.
-- Account for login flows, business context, and task-hour usage.
+#### 3. Reviewing changes and checking fixes
 
-#### Session 4: Amazon Bedrock AgentCore
+The Security Agent session showed how security feedback can be attached to infrastructure and code changes during review. The discussion also covered testing in a designated environment. The part I kept in my notes was the follow-up. A finding, the fix, and the result of a repeat check should all be traceable to the change under review.
 
-- Runtime supports session-isolated MicroVMs, runtime versions, and DEV/PROD endpoints.
-- Memory stores interaction history (STM) and extracts long-term information (LTM) in the background for reuse across sessions.
-- Strategies include Summary, User Preferences, Semantic facts, and Episodic records of how tasks were handled.
+#### 4. Keeping context with Bedrock AgentCore
 
-#### Session 5: Kiro Crew
+AgentCore Runtime illustrated how sessions can run separately. The memory discussion split the record of a current interaction from information that is kept for future sessions. The examples included short summaries, user preferences, and facts that could be useful when the next conversation begins.
 
-- Agents support code reviews and system checks around the clock. The demo collected job-market data and created charts as Artifacts in chat.
-- Auto Compact condenses context; Break down context shows token usage by component. Old memories need cleanup to control usage.
-- Limit permissions to prevent unauthorized infrastructure deletion or exposure of secrets/credentials.
+#### 5. Reviewing context and token use in Kiro Crew
 
-### Takeaways
+Kiro Crew showed work ranging from code review to producing a chart from job-market information. In the discussion, Auto Compact was used to condense context, and the context breakdown showed where tokens were being used. I also noted why an agent needs a clear boundary around the resources and credentials it can access.
 
-- **Voice AI needs more than a good model:** the STT → LLM → TTS pipeline must handle Vietnamese, interruptions, and latency well, and check content before it is spoken.
-- **Share infrastructure with control:** AWS RAM lets multiple accounts reuse subnets and Transit Gateways without recreating them, but access still has to be governed through RAM permissions, IAM, and SCPs.
-- **Security belongs in the development process:** review code and PRs and run pentests early in SIT/UAT; after a fix, retest instead of assuming it is done.
-- **Manage context and memory:** separate short-term and long-term memory, condense context, and clean up old memories so the agent keeps the right information without wasting tokens.
-- **Limit agent permissions:** grant only the permissions needed, check outputs, and never let an agent delete infrastructure or expose secrets and credentials on its own.
+### What I took away
+
+- Review speech recognition, response time, and the interview record as parts of the same voice AI flow.
+- When multiple accounts share infrastructure, identify who owns it and who can use it.
+- Keep enough context to continue a task, and retain the results of checks people may need to review later.
 
 ### My Impressions
 
-I found this MEET UP very interesting because the content ranged from AI to networking and security, which showed me many different areas of AWS. The Vietnamese AI interview demo impressed me the most, since I did not expect AI to hold such a natural conversation and score a candidate like that. My favourite part was the Kiro Crew Q&A, because the speakers went straight to practical issues such as tokens, memory, and agent permissions — exactly the questions I ran into while building AI features for our team project. After this session I understand better that building an agent is not just about making it work, but also about keeping cost and safety under control. I am grateful to the speakers for taking the time to share such useful knowledge.
+The transcript was the part of the interview demo I most wanted to look at again. If the agent gives a candidate a low score, the transcript offers a place to start checking whether it heard and understood the answer correctly. I would read it before trying to interpret the number.
+
+I also found the Kiro discussion practical. When an agent starts losing track of a task, I would first look at what context it is carrying and where its tokens are going. That gives me two concrete things to look at before changing the prompt.
 
 ---
 

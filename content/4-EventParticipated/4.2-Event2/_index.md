@@ -13,112 +13,78 @@ pre: " <b> 4.2. </b> "
 
 **Role:** Attendee.
 
-AWS Cloud Day and AI connected cloud architecture, data modernization, and agentic AI with practical enterprise use cases. The report brings together the keynote's engineering principles and selected program highlights, focusing on what makes an AI-enabled system reliable, governable, and useful in production.
+At AWS Cloud Day and AI, I paid most attention to the keynote on architecture decisions and the sessions that showed how companies review and operate their systems.
 
 ### Event Objectives
 
-- Understand the relationship between workload characteristics, systems thinking, and operational excellence.
-- Explore how data foundations, agent architecture, and AI-assisted development fit together across the software lifecycle.
-- Connect enterprise examples with decisions about reliability, security, cost, and human ownership.
+- Understand how workload requirements and failure modes affect architecture decisions.
+- Compare the ways different teams use data platforms, AI-assisted development, and cloud infrastructure in production.
+- Record the checks I would use to judge reliability, security, and cost after a release.
 
-### Featured Speakers
+### Speakers
 
-Speakers from the keynote and the 39 program sessions, grouped by organization.
+- **Dr. Werner Vogels** – CTO and Vice President at Amazon, keynote speaker.
+- **Thai Hong Pham** and **Yen Trinh** – Enterprise data architecture and application platform engineering at VPBank.
+- **Đoàn Thế Long** – Senior Manager, Software Engineering at Techcom Securities (TCBS).
+- **Vu Bui** – Technical Director at Katalon.
+- **Nguyễn Trung Trực** and **Huỳnh Văn Toán** – Platform engineering and platform leadership at GoTymeX.
+- The program also included AWS Solutions Architects and speakers from organizations including VIB, TechX, and Techcom Life.
 
-| Organization / Group | Speakers and Roles |
-| --- | --- |
-| Amazon / Keynote | **Dr. Werner Vogels** – Chief Technology Officer and Vice President, Amazon (Keynote) |
-| AWS – Solutions Architects | **Phuc Nguyen**, **Diep Nguyen Hoang**, **Dzung Ha**, **Khoi Phan**, **Quan Phuong**, **Trung Nguyen**, **Thanh Dang**, **Taiki Dang**, **Hien** |
-| AWS – Senior / Specialist Solutions Architects | **Thi Nguyen**, **Lai Trung Hieu**, **Huy Tran** – Senior Solutions Architect; **Trung Tri Nguyen** – Analytics Specialist Solutions Architect; **Toan Huynh** – Specialist Solutions Architect |
-| AWS – Customer / Account Management | **Hung Hoang**, **Linh Pham** – Senior Customer Solutions Manager; **Luu Thuy Linh** – Account Manager; **Tan Huynh**, **Trung Nguyen** – Technical Account Manager |
-| AWS Professional Services | **Thanh Nguyen** – Senior Delivery Consultant |
-| VPBank | **Thai Hong Pham** – Head of Enterprise Data Architect; **Yen Trinh** – Application Platform Engineer |
-| Techcom Securities (TCBS) | **Đoàn Thế Long** – Senior Manager, Software Engineering |
-| Vietnam International Bank (VIB) | **Tuan Le** – Head of AI Center; **Hoang Nguyen** – AWS Cloud Engineer |
-| TechX Corporation | **Ngô Mạnh Hà** – CEO |
-| Techcom Life | **Pham Tan Anh Khoa** – Head of Technology Governance & Delivery; **Vu Quang Tam** – Project Manager, AI Initiatives |
-| G-AsiaPacific Vietnam | **Vo Xuan Minh Tuan** – Senior Solutions Architect; **Phạm Thị Hồng Hạnh** – Cloud Consultant |
-| FCAJ | **Phuong Nguyen Huu** – Cloud Engineering; **Bui Huy Hoang** – Data Engineer |
-| VinUni | **Nguyen Duc Manh** – AI Researcher |
-| Canon Vietnam | **Dinh Ngoc Hieu** – System Administrator |
-| SoftwareOne Việt Nam | **Nguyen Huu Toan** – Solution Architect |
-| eCloudvalley | **Vu Gia Khanh** – Solution Architect Lead |
-| Cloud Kinetics | **Dung Luong Tien** – Cloud Engineer |
-| Katalon | **Vu Bui** – Technical Director |
-| NTQ Solution | **Phạm Minh Quang** – DevOps Engineer |
-| Renova Cloud | **Nguyễn Thái Bình** – Head of DevOps |
-| Datadog | **Bang Truong** – Sales Engineer |
-| Vingroup | **Kha Văn** – Cloud Infrastructure Security Specialist |
-| GoTymeX | **Nguyễn Trung Trực** – Senior Platform Engineer; **Huỳnh Văn Toán** – Platform Lead |
+### Notes from the keynote
 
-### Keynote: Systems Thinking and the Renaissance Developer
+#### 1. Choose the data store around the queries
 
-#### 1. Choose Architecture from Actual Workloads
+Dr. Vogels used a database failure at Amazon to explain how a system can outgrow a technology chosen for several different workloads. Looking up a value by key and joining related data place different demands on a database. The example made it easier to see how query patterns, consistency, and failure behavior influence the decision.
 
-- The account of a major database outage at Amazon illustrated the limits of applying one technology to every access pattern. Simple key-value lookups and workloads requiring relational operations have different needs; examining those needs informed the development of Dynamo.
-- The lesson is to justify a data-store choice through query patterns, consistency requirements, scale, and failure behavior.
+#### 2. Look beyond the average response time
 
-#### 2. Design and Measure for Failure
+A system can have a good average while some users still wait much longer. P99.9 gives a view of the slower end of observed requests. I also noted the role of GameDays and tested failover. Breaking a dependency in a controlled exercise lets a team observe the impact and check whether its recovery instructions are usable.
 
-- Tail latency reveals slow requests that averages or medians can hide. P99.9 describes a latency threshold covering approximately 99.9% of observed requests, not a percentage of service availability.
-- Failure isolation, tested failover, recovery procedures, and GameDay exercises turn resilience from an architectural assumption into something teams can validate. Operational readiness includes understanding how dependencies behave during an outage.
+#### 3. Keep responsibility for the system
 
-#### 3. Develop Beyond Code Generation
+The Renaissance Developer discussion covered understanding the business goal, checking dependencies, and explaining trade-offs. AI can speed up implementation. The developer still has to review what changed, how the change was tested, and what might break once it is deployed.
 
-- The Renaissance Developer combines curiosity, systems thinking, ownership, T-shaped expertise, and communication. Understanding business goals and explaining architectural trade-offs remain necessary even when AI accelerates implementation.
-- AI-generated output still needs review for correctness, security, and edge cases. Engineers retain responsibility for what reaches production and should evaluate the effect of a change across the whole system.
+### Examples from the program
 
-### Main Content and Key Highlights
+#### 1. Data that teams can share and trust
 
-#### 1. AI-Ready Data Foundations and Enterprise Analytics
+VPBank presented a Redshift example that brought data from legacy warehouses into a shared analytics platform. The session made me think about who owns each dataset and who is allowed to use it. The S3 and Apache Iceberg sessions raised related questions about data freshness, cataloging, and permissions before a system relies on that information for a decision.
 
-- The VPBank case described consolidating more than 600 TB from legacy warehouses into a Redshift analytics platform, with lakehouse integration and data sharing across teams. The architectural issue was enabling shared analytics while managing duplication, performance, and governance.
-- Other data sessions emphasized Amazon S3, Apache Iceberg, open catalogs, and consistent governance. Data freshness, lineage, quality, and permissions determine whether retrieved information is suitable evidence for an agent's answer or action.
+#### 2. AI in the software development process
 
-#### 2. AI-Native SDLC and Independent Quality Checks
+TCBS described using Kiro and AI-DLC across requirements, design, testing, and delivery. Katalon's example emphasized independent checks on generated work. The common point I wrote down was that a reviewer needs clear acceptance criteria and a record of which checks passed.
 
-- TCBS presented its adoption of Kiro and AI-DLC, reporting a 26% reduction in development time in its own case. The broader theme was applying AI to requirements, design, testing, documentation, and delivery rather than measuring progress only by generated code.
-- Spec-driven development makes requirements and acceptance criteria explicit. Katalon's software-quality example reinforced the need to validate AI-generated work independently and retain traceable evidence of checks and decisions.
+#### 3. How an agent is put together
 
-#### 3. Agent Architecture, Frameworks, and Production Services
+The sessions on Strands, LangGraph, and Bedrock AgentCore covered how an agent chooses a tool, holds state, and makes actions visible later. MCP and tools for retrieving reference material were ways to connect the agent to external context. Each extra step also adds something the team has to trace when a request takes longer or produces the wrong result.
 
-- Sessions on agent harnesses, Strands, LangGraph, and Bedrock AgentCore examined orchestration, tool execution, state, memory, and observability. Framework-level control flow and managed operating services address different parts of the system.
-- ReAct loops, MCP tools, retrieval, and multi-agent specialization connect reasoning to actions and external context. Extra agents or tools also introduce coordination and latency trade-offs, so their value should follow the task's requirements.
-- MCP and codebase Knowledge Servers supplied AWS guidance and dependency graphs to coding assistants, helping them assess how changes affect connected services.
+#### 4. Infrastructure changes through Git
 
-#### 4. GitOps, Platform Engineering, and Modernization
+The EKS and GitOps examples used Git as the record of infrastructure changes. I noted the different roles of pull request review, temporary access, and rollback. A reviewed change shows who approved it and what it affects. A rollback path gives the team something to use if the deployed version behaves differently from the one it tested.
 
-- Vinamilk's example linked AI-assisted infrastructure work with GitOps, EKS, Argo CD, human approval gates, and temporary access. Related IaC sessions used pull requests to review generated Terraform/OpenTofu changes and address configuration drift.
-- The NestJS/Angular case moved from EC2/PM2 to EKS with FluxCD, making Git the source of truth and rollback a Git revert. The EKS IDP example used Backstage, Crossplane, and Terragrunt to standardize multi-account provisioning and reduce TicketOps.
-- EKS Hybrid Nodes and AWS Transform sessions addressed containerization, SQL Server/.NET modernization, and migration-wave planning, with dependency, compatibility, and cutover checks.
+#### 5. Identity and permissions in production
 
-#### 5. Security, Workload Identity, and Controlled Autonomy
+The talks on workload identity covered IAM, STS, and short-lived sessions. A team also needs to understand which service is calling each resource and which changes require human approval. In the agent examples, those decisions affected what data a tool could read and which actions it could perform.
 
-- Workload-identity sessions connected IAM, STS, short-lived sessions, and identity context with least-privilege access across services and accounts. Removing static keys is only one part of establishing which workload may perform an action.
-- Defense-in-depth and governance sessions combined data protection, evaluations, policy controls, and human approval. Agent access should expand according to verified evidence and business authority, with clear ownership of consequential changes.
-- The DevOps Agent landing-zone session examined infrastructure read access, compliance, and hidden costs. AWS Security Agent covered organization-specific security reviews and on-demand application penetration testing.
+#### 6. What drives the cost of an AI request
 
-#### 6. Cost Control and Observability for GenAI
+The cost sessions pointed to long prompts, repeated tool calls, and sudden traffic increases. I noted the idea of matching the model to the task and tracking usage along with latency and errors. Knowing which step is expensive makes it easier to decide what to change and what to measure again afterward.
 
-- Bedrock cost-control and model-routing sessions addressed long prompts, repeated agent loops, traffic spikes, and choosing models appropriate to task complexity. Usage visibility needs actionable limits and near-real-time kill switches; a strong model is not automatically the most efficient choice for every request.
-- Monitoring discussions added cost, safety, and answer quality to latency, errors, traffic, and saturation. S3 storage-tiering sessions made a related point: a cheaper storage class must also satisfy retrieval, access-frequency, and recovery requirements.
+#### 7. Tracing an incident across services
 
-#### 7. Business Applications and Evidence-Based Operations
+GoTymeX showed how traces, Datadog metrics, and infrastructure signals can be brought together when investigating an incident. The workflow gave teams a way to narrow down the cause and check the outcome after recovery. Other sessions took a similar approach to business data, including combining sources for fraud investigation and manufacturing analytics.
 
-- TechcomLife illustrated cloud-native insurance. Amazon Quick Suite and Enterprise Knowledge Hub sessions connected fragmented data to governed business actions; Quick workshops explored custom agents, knowledge bases, prompts, skills, and deep research.
-- Fraud detection combined Iceberg/Athena, Neptune knowledge graphs, XGBoost, and GraphRAG to investigate connected fraud. Manufacturing sessions linked SCADA, Historian, and MES data through an Industrial Data Fabric for contextualized analytics.
-- GoTymeX's AWS DevOps Agent workflow correlated APM traces, Datadog metrics, and infrastructure signals across services and accounts; TechX's Xora material connected incident context with human-controlled recovery and verification. A plausible root-cause explanation still needs supporting evidence and a checked recovery outcome.
+### Takeaways for my own work
 
-### Knowledge and Lessons Learned
-
-- **Start with the workload:** Define access patterns, quality expectations, and business constraints before choosing a database, model, or agent architecture.
-- **Keep ownership with engineers:** Review requirements, proposed changes, test evidence, and rollback plans even when AI performs much of the implementation.
-- **Treat production readiness as a complete system:** Data governance, identity, resilience, observability, and cost controls need to work together.
-- **Measure business outcomes:** Evaluate completed tasks, reliable recovery, delivery quality, and cost per useful result, alongside coding speed.
+- Write down the workload and its most important queries before choosing a database or a model.
+- Review AI-generated changes against acceptance criteria, test results, and a rollback plan.
+- Check a release using a user flow, operational metrics, and cost so each observation has a context.
 
 ### My Impressions
 
-This was the first time I attended a full-day event on the scale of AWS Cloud Day, so I felt quite overwhelmed but also very excited. The keynote by Dr. Werner Vogels impressed me the most, especially the story about the database incident at Amazon, which helped me understand that technology choices should come from how a system is actually used, not from using one tool for every problem. Enterprise sessions such as those from VPBank and TCBS also showed me how enterprises really bring AI into operations, with many requirements around security, reliability, and cost that I had never thought about before. I am grateful to the speakers for taking the time to share; this event gave me a broader view of Cloud and AI and more motivation to keep learning.
+The keynote changed the question I would ask when a dashboard shows a good average. I would ask which users are still waiting and which part of the request is taking the time. For a flow like checkout, I would start with one slow request and trace it through the API and its dependencies. Following one request gives me a clear starting point.
+
+The company examples also gave me a way to read architecture diagrams. When I see a service in a diagram now, I want to know what work it handles, who can access it, and what the team will look at if it fails. Those are the questions I want to bring to the next project discussion.
 
 ---
 

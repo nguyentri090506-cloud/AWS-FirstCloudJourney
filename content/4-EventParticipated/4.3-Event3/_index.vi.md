@@ -8,6 +8,8 @@ pre: " <b> 4.3. </b> "
 
 # Bài thu hoạch: Buổi MEET UP
 
+Buổi meetup tháng 10 bắt đầu với demo phỏng vấn qua điện thoại bằng tiếng Việt, sau đó chuyển sang chia sẻ tài nguyên AWS, rà soát bảo mật và quản lý ngữ cảnh cho agent.
+
 ### Thông tin sự kiện
 
 | Mục          | Thông tin                                         |
@@ -17,62 +19,56 @@ pre: " <b> 4.3. </b> "
 | Địa điểm     | Tầng 26, Bitexco Financial Tower, TP. Hồ Chí Minh |
 | Vai trò      | Người tham dự                                     |
 
-### Mục tiêu
+### Mục tiêu sự kiện
 
-Tìm hiểu AI agent, chia sẻ tài nguyên và kiểm tra bảo mật trên AWS.
+- Theo dõi luồng Voice AI tiếng Việt từ lúc nhận âm thanh đến khi phản hồi và lưu lại nội dung phỏng vấn.
+- Tìm hiểu cách các tài khoản AWS dùng chung tài nguyên mạng và vị trí của bước rà bảo mật trong quá trình phát triển.
+- Xem cách AgentCore và Kiro Crew xử lý phiên làm việc, bộ nhớ, ngữ cảnh và quyền của agent.
 
-### Diễn giả tiêu biểu
+### Diễn giả
 
-- **Kiệt Trần** – AI Engineer, Revve AI.
-- **Long Huỳnh** – DevSecOps, Styl Solution.
+- **Kiệt Trần** – AI Engineer tại Revve AI.
+- **Long Huỳnh** – DevSecOps tại Styl Solution.
 - **Thịnh Nguyễn** – Styl Solution.
 - **Xuân An** – Leader AWS Student Builder Group HCMUTE.
-- **Khoa Kiều** – Tech Lead ACB.
+- **Khoa Kiều** – Tech Lead tại ACB.
 - **Nghi Danh** – AWS Community Builder.
 
-### Nội dung chính
+### Ghi chép theo từng phiên
 
-#### Session 1: Hear, Think, Speak – Voice AI tiếng Việt
+#### 1. Cuộc phỏng vấn qua điện thoại bằng tiếng Việt
 
-- Demo AI gọi phỏng vấn Cloud Engineer bằng tiếng Việt khoảng 3 phút, sau đó có transcript, tóm tắt và điểm đánh giá.
-- Quy trình: chào hỏi → kinh nghiệm → hai câu hỏi kỹ thuật → câu hỏi của ứng viên → kết thúc.
-- Luồng xử lý STT → LLM → TTS cần xử lý tốt tiếng Việt, ngắt lời, độ trễ và kiểm tra nội dung trước khi phát giọng nói.
+Trong demo, agent gọi một ứng viên để phỏng vấn ngắn cho vị trí Cloud Engineer. Agent hỏi về kinh nghiệm, chuyển qua câu hỏi kỹ thuật, dành thời gian cho ứng viên hỏi rồi trả ra bản chép lời, tóm tắt và điểm. Em có thể nhìn lại nội dung cuộc gọi sau khi nó kết thúc nhờ phần kết quả này.
 
-#### Session 2: AWS Resource Access Manager
+Luồng xử lý có ba bước. Hệ thống chuyển âm thanh thành văn bản, dùng mô hình ngôn ngữ để chọn câu trả lời rồi đọc lại thành tiếng. Khi người gọi ngắt lời hoặc đợi phản hồi, họ có thể nhận ra ngay độ trễ của các bước. Nếu bản chép lời sai, câu hỏi tiếp theo và bản tóm tắt cũng có thể bị ảnh hưởng.
 
-- Chia sẻ subnet, Transit Gateway và Resolver rules giữa các account để dùng chung hạ tầng.
-- Owner quản lý tài nguyên; RAM permissions, IAM và SCP kiểm soát quyền sử dụng.
-- Hữu ích với doanh nghiệp có nhiều team/account và cần quản lý mạng tập trung.
+#### 2. Dùng chung tài nguyên mạng giữa các tài khoản AWS
 
-#### Session 3: AWS Continuum / Security Agent
+Phần AWS Resource Access Manager lấy subnet, Transit Gateway và quy tắc Resolver làm ví dụ chia sẻ tài nguyên. Một tài khoản đứng tên và quản lý tài nguyên, các nhóm ở tài khoản khác có thể dùng phần được chia sẻ cho công việc của mình. Em ghi lại hai câu cần hỏi khi xem cấu hình là ai sở hữu tài nguyên và tài khoản dùng chung đang có quyền gì.
 
-- Review thiết kế, Terraform/code và PR/MR trên GitHub/GitLab; comment tại dòng lỗi và đề xuất bản vá.
-- Pentest SIT/UAT bằng tài khoản thử, kiểm tra chuỗi lỗ hổng và trả về attack graph, bằng chứng. Sửa xong cần kiểm thử lại.
-- Cần chú ý luồng đăng nhập, ngữ cảnh nghiệp vụ và task-hours khi chạy kiểm tra.
+#### 3. Rà thay đổi và kiểm tra sau khi sửa
 
-#### Session 4: Amazon Bedrock AgentCore
+Phần Security Agent cho thấy góp ý về bảo mật có thể xuất hiện ngay lúc review mã và cấu hình hạ tầng. Buổi chia sẻ cũng nhắc đến việc kiểm tra ở môi trường dành riêng cho thử nghiệm. Điều em ghi lại là nên nối được phát hiện ban đầu, phần sửa và kết quả kiểm tra lại với đúng thay đổi đang được review.
 
-- Runtime hỗ trợ chạy agent trong MicroVM cách ly theo session; quản lý version và endpoint DEV/PROD.
-- Memory lưu lịch sử tương tác (STM) và trích xuất thông tin dài hạn (LTM) ở nền để dùng qua nhiều phiên.
-- Các strategy gồm Summary (tóm tắt), User Preferences (sở thích), Semantic (kiến thức) và Episodic (cách xử lý nhiệm vụ).
+#### 4. Giữ ngữ cảnh giữa các phiên bằng Bedrock AgentCore
 
-#### Session 5: Kiro Crew
+Phần Runtime minh họa cách chạy riêng từng phiên. Phần Memory chia thông tin thành lịch sử của phiên đang xử lý và những gì cần lưu cho lần sau. Ví dụ có bản tóm tắt, sở thích và các thông tin liên quan có thể giúp agent tiếp tục ở một cuộc trao đổi khác.
 
-- Agent hỗ trợ review code, kiểm tra hệ thống 24/7. Demo thu thập dữ liệu việc làm và tạo biểu đồ dạng Artifacts ngay trong chat.
-- Auto Compact rút gọn context; Break down context giúp xem lượng token từng phần. Memory cũ cần được dọn để kiểm soát mức dùng.
-- Giới hạn quyền để agent không tự ý xóa hạ tầng hoặc làm lộ secret/credential.
+#### 5. Xem ngữ cảnh và lượng token trong Kiro Crew
 
-### Bài học rút ra
+Kiro Crew có ví dụ về review code và demo lấy thông tin việc làm để dựng biểu đồ. Trong phần trao đổi, Auto Compact dùng để rút gọn ngữ cảnh. Màn hình phân tích ngữ cảnh cho biết phần nào đang dùng nhiều token. Em cũng ghi lại việc cần đặt phạm vi rõ ràng cho tài nguyên và thông tin xác thực mà agent được phép dùng.
 
-- **Voice AI cần nhiều hơn một model tốt:** luồng STT → LLM → TTS phải xử lý tốt tiếng Việt, ngắt lời và độ trễ, đồng thời kiểm tra nội dung trước khi phát ra giọng nói.
-- **Dùng chung hạ tầng có kiểm soát:** AWS RAM giúp nhiều account dùng chung subnet, Transit Gateway mà không phải tạo lại, nhưng quyền vẫn phải được quản lý chặt bằng RAM permissions, IAM và SCP.
-- **Bảo mật nên đi cùng quá trình phát triển:** review code, PR và pentest sớm ở môi trường SIT/UAT; sửa lỗi xong phải kiểm thử lại chứ không xem như đã xong.
-- **Quản lý context và memory:** tách bộ nhớ ngắn hạn và dài hạn, rút gọn context và dọn memory cũ để agent giữ đúng thông tin, tránh tốn token.
-- **Giới hạn quyền của agent:** chỉ cấp đúng quyền cần thiết, kiểm tra đầu ra và không để agent tự ý xóa hạ tầng hay làm lộ secret, credential.
+### Bài học sau buổi meetup
+
+- Khi xem Voice AI, theo dõi cả bước nhận giọng nói, thời gian phản hồi và bản ghi cuộc gọi.
+- Với hạ tầng dùng chung, xác định ai quản lý tài nguyên và ai có quyền sử dụng trước khi cấu hình.
+- Chọn thông tin đủ để tiếp tục công việc, đồng thời lưu lại kết quả kiểm tra mà người khác có thể cần xem lại.
 
 ### Cảm nhận
 
-Em cảm thấy buổi MEET UP lần này rất thú vị vì nội dung đi từ AI, mạng cho tới bảo mật, giúp em thấy được nhiều mảng khác nhau trên AWS. Em ấn tượng nhất với demo AI phỏng vấn bằng tiếng Việt, vì không nghĩ AI có thể nói chuyện tự nhiên và chấm điểm ứng viên như vậy. Phần em thích nhất là Q&A của Kiro Crew vì anh chị nói thẳng vào những vấn đề thực tế như token, memory và quyền của agent, đúng những thắc mắc em gặp khi làm tính năng AI cho dự án của nhóm. Sau buổi này em hiểu rõ hơn rằng làm agent không chỉ là cho nó chạy được mà còn phải kiểm soát chi phí và an toàn. Em cảm ơn các anh chị diễn giả đã dành thời gian chia sẻ những kiến thức bổ ích này.
+Phần em muốn mở lại nhất trong demo là bản chép lời cuộc phỏng vấn. Nếu agent chấm điểm thấp, bản chép lời cho em một chỗ bắt đầu để xem nó có nghe và hiểu đúng câu trả lời không. Em sẽ đọc đoạn đó trước khi nhìn vào điểm.
+
+Phần Kiro cũng sát với việc em muốn thử. Khi agent bắt đầu lệch đề, em sẽ xem nó đang mang theo những thông tin nào và token đang dồn vào đâu. Đó là hai chỗ em có thể xem cụ thể trước khi sửa prompt.
 
 ---
 

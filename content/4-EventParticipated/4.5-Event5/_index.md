@@ -8,6 +8,8 @@ pre: " <b> 4.5. </b> "
 
 # Event Report: MEET UP
 
+The November meetup focused on what needs to change when an AI agent moves from a demo to something people use every day.
+
 ### Event Information
 
 | Item     | Details                                             |
@@ -17,58 +19,57 @@ pre: " <b> 4.5. </b> "
 | Location | Floor 26, Bitexco Financial Tower, Ho Chi Minh City |
 | Role     | Attendee                                            |
 
-### Purpose
+### Event Objectives
 
-Learn what it takes to move an AI prototype into production, and how Amazon Bedrock AgentCore helps run agents securely and at scale.
+- Identify the work that comes between an AI prototype and a service people can use in production.
+- Understand how Strands and Bedrock AgentCore support application development, runtime, identity, tools, memory, and tracing.
+- Learn how to define success and choose checks for both expected and difficult requests.
 
-### Featured Speakers
+### Speakers
 
-- **Trần Phương Huyền** – AI Engineer Fresher, FPT Software.
-- **Nguyễn Lâm Anh** – AI Engineer, FCAJ.
-- **Huỳnh An Khương** – AI Engineer, FPT Software.
-- **Nguyễn Quốc Bảo** – Cloud Engineer, AWS First Cloud AI Journey.
 - **Khang Dương** – FCAJ member.
+- **Nguyễn Lâm Anh** – AI Engineer at FCAJ.
+- **Trần Phương Huyền** – AI Engineer Fresher at FPT Software.
+- **Nguyễn Quốc Bảo** – Cloud Engineer at AWS First Cloud AI Journey.
+- **Huỳnh An Khương** – AI Engineer at FPT Software.
 
-### Sessions
+### Notes from the four sessions
 
-#### Session 1: From Prototype to Production – Secure, Reliable, Scalable Enterprise AI on the Cloud (Khang Dương)
+#### 1. What changes when a prototype goes live
 
-- A restaurant analogy ran through the talk: a prototype is a home kitchen, enterprise AI is a restaurant chain, and the cloud is the central kitchen.
-- Academic AI optimizes accuracy on a clean, fixed dataset; enterprise AI must deliver business value on real, changing data for millions of users, 24/7.
-- A real AI system needs more than a model: data pipeline, monitoring, and four pillars – security (KMS, IAM, Guardrails), elastic scalability (Lambda, Auto Scaling, Load Balancer), reliability (health checks, retry, failover, alarms), and cost (pay-per-use, right-sizing, caching).
-- Use AI wisely: a large model orchestrates while small, cheap models handle simple tasks, and repeated questions are cached.
+Khang Dương compared a prototype to cooking at home and a production service to running a restaurant chain. The comparison worked for me because a service with real users has to manage changing demand, available resources, and the quality of its output at the same time. The production discussion covered data pipelines, access control, monitoring, recovery, and cost.
 
-#### Session 2: Enterprise Challenges and Amazon Bedrock AgentCore (Nguyễn Lâm Anh)
+One example was how to assign work to models. A more capable model can handle a complicated decision while a smaller model handles a routine step. Reusing an answer may also help when the same request comes up again and the underlying data permits it. In both cases, the team needs a way to check that the saved time or cost still gives users a useful result.
 
-- Prototypes struggle in production because every team rebuilds the same agent setup; the Duolingo case shows why a shared agent platform matters.
-- Strands Agents SDK builds the agent inside the application (model + tools, e.g. an order lookup tool); AgentCore Runtime runs it with managed compute, isolated sessions, and scaling.
-- AgentCore handles the runtime, while the team still owns business rules, data, tools, and testing.
-- AgentCore map: Runtime, Identity, Gateway, Memory, and Observability.
+#### 2. Building and running an agent on a shared platform
 
-#### Session 3: From Prototype to Production – Case Studies (Trần Phương Huyền)
+Nguyễn Lâm Anh used a shared-platform example to explain why teams may want common infrastructure for several agents. Strands is where the application connects a model to tools, such as a tool that retrieves an order. Bedrock AgentCore Runtime provides an environment to run it with isolated sessions and managed scaling.
 
-- Three challenges for agents in production: security & scalability, integration & context, observability & evaluation.
-- Cox Automotive standardized on AgentCore (Runtime, Identity, Guardrails, Memory, Observability): 17 agent solutions in production from 57 ideas, and fleet repair estimates reduced from 8–48 hours to about 30 minutes.
-- Mobileye used a hybrid design – on-premises tickets with a cloud support agent calling live data through MCP – and automated 66% of tickets with a 98% success rate.
-- Agents do not throw errors, so every run must be traced and graded (code checks, LLM-as-a-judge, red teaming); set targets before building.
+I wrote down where the application team's responsibility starts. The team defines the business rules, decides what the agent may call, and checks data and outputs. Runtime hosts the agent, and the application team verifies whether an order lookup or customer reply follows the business rules.
 
-#### Session 4: The Core of Agent – AgentCore Components (Nguyễn Quốc Bảo & Huỳnh An Khương)
+#### 3. Evaluating agents against real work
 
-- **Identity:** inbound auth checks the user calling the agent, outbound auth checks the agent accessing resources on the user's behalf; the Workload Access Token carries both the agent and user identities.
-- **Gateway:** turns APIs and tools into MCP tools, with tool search, fine-grained access control, and private connectivity, so agents do not need one integration per tool.
-- **Memory:** short-term memory stores raw interactions; long-term memory extracts preferences, summaries, and episodes into a vector store, segmented by namespace and encrypted.
-- **Observability:** OpenTelemetry-compatible traces of tokens, tool calls, and LLM calls, integrated with CloudWatch.
-- Applied to a real application: multi-agent patterns with Strands (routing, sequential, parallel, evaluator–optimizer), the ReAct loop, RAG, human-in-the-loop approval, and Langfuse for tracing.
+Trần Phương Huyền's examples described how Cox Automotive used a common platform for several agents and how Mobileye kept its ticket data on premises while using a cloud agent to help handle tickets. Each case had a different starting point and task to evaluate.
 
-### Takeaways
+The examples made it clear why a team should set a target before it runs a prototype. A response can sound complete even when the agent has misunderstood the request or called the wrong tool. Recording its steps and checking the result against the task give the team evidence for deciding when it is ready.
 
-- A working demo is only the start; security, scaling, reliability, and cost need to be planned from day one.
-- Agents are only useful when they can reach real systems and data, with clear permissions for what they can touch.
-- Log and evaluate every agent run, and set a target before building, because agents fail quietly instead of throwing errors.
+#### 4. Separating access, tools, memory, and traces
+
+Nguyễn Quốc Bảo and Huỳnh An Khương walked through the roles of the main AgentCore components. Identity covers who can call an agent and what the agent can reach. Gateway connects tools to the agent. Memory can preserve details for later sessions. Observability lets a team follow tool and model calls and see usage when reviewing a run.
+
+I could place those components against a single order lookup. There is a user who makes the request, a tool that reads order information, context that may be relevant, and a trace that records how those parts worked together.
+
+### Takeaways for my own work
+
+- Decide which user flow the agent should handle and how to measure a useful result before choosing services.
+- Identify the data and tools it needs, then set access and review steps around the actions it can take.
+- Keep enough evidence in traces to look into wrong answers, slow steps, and avoidable model calls.
 
 ### My Impressions
 
-I felt happy and grateful that the speakers took the time and effort to share such useful knowledge, which will be important later on. When I get the chance to work at large corporations and enterprises and get hands-on with big projects, I will not feel as lost, because I have already learned and heard about these topics. I was impressed by the huge amount of new knowledge, which was also genuinely interesting and answered many of my questions as someone just taking my first steps with Cloud and AWS.
+If I were preparing an agent for order lookup, I would test a request without an order number and another where the lookup tool times out. I want to see what the agent says, whether it makes a reasonable next move, and whether the trace explains that move. A working demo gives me a place to begin those tests.
+
+I also came away with a clearer question to ask before handing over a feature. If the answer is wrong tomorrow, which part of the record will let the next person work out why? For me, a trace that answers that question is part of making the feature ready to use.
 
 ---
 
